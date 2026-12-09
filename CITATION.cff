@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this version when using the replication materials."
+title: "Item 1A risk-factor disclosures and post-filing volatility: Replication materials"
+authors:
+  - family-names: Slánský
+    given-names: Šimon
+version: "1.1"
+repository-code: "https://github.com/SimonSlansky/item1a-volatility-replication"
