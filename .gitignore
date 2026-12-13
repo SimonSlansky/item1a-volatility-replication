@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+data/.cache/
+data/prices/
+data/prices_raw/
+data/text_sections.csv
+data/lm_master.csv
+data/validation_sample.csv

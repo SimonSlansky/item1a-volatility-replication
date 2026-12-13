@@ -1,0 +1,24 @@
+{
+  "verdict": "not supported",
+  "rule": "Thesis appendix, H3 decision rule",
+  "evidence": {
+    "ind+year": {
+      "positive": false,
+      "negative": false,
+      "coef": 0.0031721634302153134,
+      "p": 0.9895328809744528,
+      "p_holm": 1.0,
+      "coef_fixedlen": 0.4389251104779831,
+      "p_fixedlen": 0.12199381364731514
+    },
+    "firm+year": {
+      "positive": false,
+      "negative": false,
+      "coef": 0.32070772469483144,
+      "p": 0.5932778995467609,
+      "p_holm": 1.0,
+      "coef_fixedlen": 0.28302244284282196,
+      "p_fixedlen": 0.6159900337593905
+    }
+  }
+}

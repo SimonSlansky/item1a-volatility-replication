@@ -1,0 +1,9 @@
+stat,value,n,sample
+corr_omission_1a_log_words_1a,-0.9148741224852371,4660,"H3 regression sample, h=30d"
+corr_omission_fixedlen_1a_log_words_1a,0.42290500976537493,4660,"H3 regression sample, h=30d"
+corr_omission_pooled_1a_log_words_1a,-0.9332940560544554,4660,"H3 regression sample, h=30d"
+corr_om_resid_log_words_1a,-1.3711269265269036e-15,4602,"H3 regression sample, h=30d"
+corr_omission_1a_log_words_1a_all_valid,-0.9145174842802561,5201,all firm-years with omission and >=100 words
+decile_n_dropped_cells_lt10,997.0,4660,H3 sample
+decile_n_kept,3663.0,4660,H3 sample
+fixedlen_short_share,0.050643776824034335,4660,H3 sample
